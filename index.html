@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DriveX | Premium Car Showcase & Exotic Automotive Showroom</title>
+  <meta name="description" content="Explore DriveX, a premier frontend car showcase featuring the world's most elite supercars, hypercars, and grand tourers. Drive your dream today." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e61d2b'><path d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/></svg>" />
+
+  <!-- Google Fonts: Outfit (Display) and Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom DriveX Stylesheet -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR (WITH RESPONSIVE HAMBURGER & THEME TOGGLE)
+       ========================================================================= -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo" id="brandLogo" aria-label="DriveX Home">
+        <span>Drive<span class="logo-x">X</span></span>
+        <span class="logo-tag">Showroom</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="nav-links" id="navMenu">
+        <a href="#home" class="nav-link active" id="navHomeLink">Home</a>
+        <a href="#stats" class="nav-link" id="navStatsLink">Statistics</a>
+        <a href="#featured" class="nav-link" id="navFeaturedLink">Featured</a>
+        <a href="#cars" class="nav-link" id="navCarsLink">Showroom</a>
+        <a href="#about" class="nav-link" id="navAboutLink">About</a>
+        <a href="#contact" class="nav-link" id="navContactLink">Contact</a>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button (Dark / Light Mode) -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark/light mode" title="Toggle Light / Dark Mode">
+          <i class="fa-solid fa-sun" id="themeToggleIcon"></i>
+        </button>
+
+        <!-- Direct Inventory Link CTA -->
+        <a href="#cars" class="btn btn-primary btn-sm" id="navExploreBtn">
+          <span>Explore Fleet</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop Overlay -->
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- =========================================================================
+       2. HERO SECTION (HOME)
+       ========================================================================= -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="hero-tag-dot"></span>
+            <span>2024 Ultimate Supercar Collection</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-highlight">Drive Your</span> <br />
+            <span class="hero-title-accent">Dream.</span>
+          </h1>
+
+          <p class="hero-description">
+            Experience the pinnacle of automotive engineering, uncompromised speed, and timeless luxury. DriveX curates the world's most coveted supercars and hypercars ready for your command.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#cars" class="btn btn-primary" id="heroExploreCarsBtn">
+              <i class="fa-solid fa-car-side"></i>
+              <span>Explore Fleet</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="heroBookDriveBtn">
+              <i class="fa-solid fa-calendar-check"></i>
+              <span>Book a Test Drive</span>
+            </a>
+          </div>
+
+          <!-- Quick Vehicle Performance Specs -->
+          <div class="hero-specs">
+            <div class="hero-spec-item">
+              <div class="hero-spec-value">986 <span>HP</span></div>
+              <div class="hero-spec-label">Peak Performance</div>
+            </div>
+            <div class="hero-spec-item">
+              <div class="hero-spec-value">2.5 <span>s</span></div>
+              <div class="hero-spec-label">0-60 MPH Acceleration</div>
+            </div>
+            <div class="hero-spec-item">
+              <div class="hero-spec-value">212 <span>MPH</span></div>
+              <div class="hero-spec-label">Max Track Velocity</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Car Showcase Card -->
+        <div class="hero-image-wrapper">
+          <div class="hero-car-card">
+            <div class="hero-car-badge">
+              <i class="fa-solid fa-fire text-accent"></i>
+              <span>Spotlight of the Month</span>
+            </div>
+            <img 
+              src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=1200&q=80" 
+              alt="Porsche 911 GT3 RS in Carbon Track Livery" 
+              class="hero-car-img"
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80';"
+            />
+            <div class="hero-car-overlay">
+              <div>
+                <div class="hero-car-name">Porsche 911 GT3 RS</div>
+                <div class="hero-spec-label">Track Special • 518 HP • 3.0s 0-60</div>
+              </div>
+              <div class="hero-car-price">$241,300</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. STATISTICS & MILESTONES SECTION (ANIMATED COUNTERS)
+       ========================================================================= -->
+  <section class="stats-section reveal-on-scroll" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Stat Card 1 -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper">
+            <i class="fa-solid fa-car-rear"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Car Models</div>
+            <div class="stat-sub">Curated supercars & track specials</div>
+          </div>
+        </div>
+
+        <!-- Stat Card 2 -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="20">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Elite Brands</div>
+            <div class="stat-sub">World-renowned luxury marques</div>
+          </div>
+        </div>
+
+        <!-- Stat Card 3 -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="1000">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Happy Customers</div>
+            <div class="stat-sub">Satisfied drivers & collectors globally</div>
+          </div>
+        </div>
+
+        <!-- Stat Card 4 -->
+        <div class="stat-card">
+          <div class="stat-icon-wrapper">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">Years Experience</div>
+            <div class="stat-sub">Exotic motorsport curation heritage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. POPULAR BRANDS SECTION
+       ========================================================================= -->
+  <section class="section section-alt reveal-on-scroll" id="brands">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-award"></i>
+          <span>Elite Marques</span>
+        </div>
+        <h2 class="section-title">Popular Brands</h2>
+        <p class="section-subtitle">
+          Explore iconic luxury and motorsport manufacturers renowned worldwide for uncompromising performance.
+        </p>
+      </div>
+
+      <!-- Brands Dynamic Grid -->
+      <div class="brands-grid" id="popularBrandsGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. FEATURED CARS CAROUSEL SECTION (HOME)
+       ========================================================================= -->
+  <section class="section reveal-on-scroll" id="featured">
+    <div class="container">
+      <div class="section-header-flex">
+        <div class="section-header-left">
+          <div class="section-badge">
+            <i class="fa-solid fa-star"></i>
+            <span>Curated Highlights</span>
+          </div>
+          <h2 class="section-title">Featured Supercars</h2>
+          <p class="section-subtitle">
+            Hand-selected by DriveX automotive curators for supreme aesthetics, razor-sharp handling, and jaw-dropping horsepower.
+          </p>
+        </div>
+
+        <!-- Carousel Nav Controls -->
+        <div class="carousel-nav-controls">
+          <button type="button" class="carousel-btn carousel-prev" id="carouselPrevBtn" aria-label="Previous featured vehicle" title="Previous Slide">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" class="carousel-play-pause-btn" id="carouselPlayPauseBtn" aria-label="Toggle autoplay" title="Pause Autoplay">
+            <i class="fa-solid fa-pause" id="carouselPlayPauseIcon"></i>
+          </button>
+          <button type="button" class="carousel-btn carousel-next" id="carouselNextBtn" aria-label="Next featured vehicle" title="Next Slide">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Carousel Container -->
+      <div class="featured-carousel-wrapper" id="featuredCarouselWrapper">
+        <!-- Autoplay Progress Indicator -->
+        <div class="carousel-progress-bar-container">
+          <div class="carousel-progress-bar" id="carouselProgressBar"></div>
+        </div>
+
+        <!-- Carousel Slides Viewport -->
+        <div class="featured-carousel" id="featuredCarousel">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Indicators / Dots -->
+        <div class="carousel-indicators" id="carouselIndicators">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. CARS CATALOG SECTION (CARS PAGE/SECTION)
+       ========================================================================= -->
+  <section class="section section-alt reveal-on-scroll" id="cars">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Showroom Inventory</span>
+        </div>
+        <h2 class="section-title">Explore Our Full Fleet</h2>
+        <p class="section-subtitle">
+          Browse our complete catalog of sports cars, hypercars, track specials, and luxury grand tourers. Filter by category, price, or search your dream model.
+        </p>
+      </div>
+
+      <!-- Filter, Search, and Sort Controls Bar -->
+      <div class="cars-controls" id="carsControls">
+        <!-- Search Input Bar with Clear Button and Reset Filters -->
+        <div class="search-row">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input 
+              type="text" 
+              id="carSearchInput" 
+              class="search-input" 
+              placeholder="Search by brand or model (e.g. Porsche, Ferrari, GT3, V10, Superleggera)..." 
+              aria-label="Search cars catalog"
+            />
+            <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Clear search input" title="Clear search">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <!-- Reset Filters Button -->
+          <button type="button" class="btn btn-secondary btn-sm reset-filters-btn" id="resetFiltersBtn" title="Reset all active filters and search">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Reset Filters</span>
+          </button>
+        </div>
+
+        <!-- Secondary Controls: Brand Filter, Price Range Filter, Sort Options -->
+        <div class="controls-filter-bar">
+          <!-- Brand Filter Dropdown -->
+          <div class="filter-group">
+            <label for="brandFilterSelect" class="filter-group-label">
+              <i class="fa-solid fa-car"></i> Brand
+            </label>
+            <select id="brandFilterSelect" class="filter-select" aria-label="Filter by vehicle brand">
+              <option value="All">All Brands</option>
+              <option value="Porsche">Porsche</option>
+              <option value="Ferrari">Ferrari</option>
+              <option value="Lamborghini">Lamborghini</option>
+              <option value="McLaren">McLaren</option>
+              <option value="Aston Martin">Aston Martin</option>
+              <option value="BMW">BMW</option>
+              <option value="Mercedes-AMG">Mercedes-AMG</option>
+              <option value="Audi">Audi</option>
+              <option value="Ford">Ford</option>
+              <option value="Chevrolet">Chevrolet</option>
+            </select>
+          </div>
+
+          <!-- Price Range Slider Filter -->
+          <div class="filter-group price-filter-group">
+            <div class="price-slider-header">
+              <label for="priceRangeInput" class="filter-group-label">
+                <i class="fa-solid fa-tag"></i> Max Price
+              </label>
+              <span class="price-slider-value" id="priceRangeValue">$600,000</span>
+            </div>
+            <div class="slider-track-container">
+              <input 
+                type="range" 
+                id="priceRangeInput" 
+                class="price-range-slider" 
+                min="50000" 
+                max="600000" 
+                step="10000" 
+                value="600000" 
+                aria-label="Filter vehicles by maximum price"
+              />
+            </div>
+          </div>
+
+          <!-- Sort Select Dropdown -->
+          <div class="filter-group">
+            <label for="carSortSelect" class="filter-group-label">
+              <i class="fa-solid fa-arrow-down-short-wide"></i> Sort By
+            </label>
+            <select id="carSortSelect" class="filter-select" aria-label="Sort vehicle inventory">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="power-desc">Highest Horsepower</option>
+              <option value="mileage-asc">Lowest Mileage</option>
+              <option value="name-asc">Model Name (A-Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs & Favorites Pill -->
+        <div class="filter-tabs" id="categoryFilterTabs" role="tablist">
+          <button type="button" class="filter-btn active" data-category="All" role="tab">All Vehicles</button>
+          <button type="button" class="filter-btn" data-category="Supercar" role="tab">Supercars</button>
+          <button type="button" class="filter-btn" data-category="Hypercar" role="tab">Hypercars</button>
+          <button type="button" class="filter-btn" data-category="Track Special" role="tab">Track Specials</button>
+          <button type="button" class="filter-btn" data-category="Grand Tourer" role="tab">Grand Tourers</button>
+          <button type="button" class="filter-btn filter-btn-fav" data-category="Favorites" id="favFilterBtn" role="tab">
+            <i class="fa-solid fa-heart text-accent"></i>
+            <span>Favorites (<span id="favFilterCount">0</span>)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Results Count Status & Active Filter Badges -->
+      <div class="results-header-row">
+        <div class="results-count" id="carsResultCount">
+          Showing all available vehicles
+        </div>
+        <div class="active-filters-badges" id="activeFilterBadges">
+          <!-- Populated when filters are active -->
+        </div>
+      </div>
+
+      <!-- Cars Main Grid -->
+      <div class="cars-grid" id="carsGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. ABOUT SECTION
+       ========================================================================= -->
+  <section class="section reveal-on-scroll" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left Content -->
+        <div class="about-content-left">
+          <div class="section-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>The DriveX Legacy</span>
+          </div>
+          
+          <h2 class="section-title">The Pinnacle of Automotive Distinction</h2>
+          
+          <p class="about-lead">
+            Founded with an unyielding passion for speed and engineering elegance, DriveX stands as the premier destination for discerning drivers and collectors.
+          </p>
+
+          <p class="about-text">
+            We bridge the gap between automotive dreams and reality. Every supercar in our portfolio undergoes exhaustive mechanical verification, dynamic road tuning, and aesthetic detailing before being presented on our showroom floor.
+          </p>
+
+          <!-- Milestone Counter Stats in About -->
+          <div class="about-stats-grid">
+            <div class="about-stat">
+              <div class="stat-num">500<span>+</span></div>
+              <div class="stat-desc">Exotic Cars Delivered</div>
+            </div>
+            <div class="about-stat">
+              <div class="stat-num">99.8<span>%</span></div>
+              <div class="stat-desc">Client Satisfaction</div>
+            </div>
+            <div class="about-stat">
+              <div class="stat-num">150<span>-pt</span></div>
+              <div class="stat-desc">Technical Inspection</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase -->
+        <div class="about-visual">
+          <div class="about-image-card">
+            <img 
+              src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80" 
+              alt="DriveX High Performance Workshop and Showroom" 
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80';"
+            />
+          </div>
+
+          <!-- Floating Guarantee Pill -->
+          <div class="about-floating-card">
+            <div class="floating-icon">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <div class="floating-text">
+              <h4>Certified Provenance</h4>
+              <p>100% verified vehicle history & track readiness</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Us Cards Grid -->
+      <div class="why-us-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-car"></i>
+          </div>
+          <h3 class="feature-title">Curated Excellence</h3>
+          <p class="feature-desc">
+            We exclusively select pristine, low-mileage sports cars and limited-run hypercars with clean heritage.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3 class="feature-title">150-Point Inspection</h3>
+          <p class="feature-desc">
+            Master certified technicians rigorously inspect engine diagnostics, telemetry, suspension, and braking systems.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h3 class="feature-title">White-Glove VIP Delivery</h3>
+          <p class="feature-desc">
+            Enclosed transport delivery directly to your estate, race track, or private hangar anywhere globally.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-handshake-simple"></i>
+          </div>
+          <h3 class="feature-title">Transparent Sourcing</h3>
+          <p class="feature-desc">
+            Direct pricing, zero hidden fees, custom concierge bespoke sourcing, and comprehensive warranty coverage.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. CONTACT SECTION WITH FRONTEND FORM VALIDATION
+       ========================================================================= -->
+  <section class="section section-alt reveal-on-scroll" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Direct Concierge</span>
+        </div>
+        <h2 class="section-title">Connect With DriveX</h2>
+        <p class="section-subtitle">
+          Schedule a private showroom viewing, arrange a test drive, or discuss bespoke vehicle sourcing with our specialists.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Contact Info Cards -->
+        <div class="contact-info-column">
+          <!-- Card 1: Location -->
+          <div class="contact-info-card">
+            <div class="contact-card-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-card-text">
+              <h4>Executive Showroom</h4>
+              <p>8420 Motorsport Boulevard, Suite 100<br />Newport Beach, CA 92660</p>
+            </div>
+          </div>
+
+          <!-- Card 2: Phone -->
+          <div class="contact-info-card">
+            <div class="contact-card-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="contact-card-text">
+              <h4>VIP Phone Line</h4>
+              <p>+1 (800) 555-DRIVEX<br />+1 (949) 555-0199</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Email -->
+          <div class="contact-info-card">
+            <div class="contact-card-icon">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="contact-card-text">
+              <h4>Concierge Email</h4>
+              <p>concierge@drivex-showcase.com<br />inquiries@drivex.com</p>
+            </div>
+          </div>
+
+          <!-- Card 4: Operating Hours -->
+          <div class="contact-info-card">
+            <div class="contact-card-icon">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div class="contact-card-text">
+              <h4>Showroom Hours</h4>
+              <p>Monday – Saturday: 9:00 AM – 7:00 PM<br />Sunday: By Private Appointment Only</p>
+              <span class="contact-hours-badge">
+                <i class="fa-solid fa-circle text-accent" style="font-size: 6px; vertical-align: middle;"></i> Showroom Open
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form with Frontend Validation -->
+        <div class="contact-form-card">
+          <!-- Success Notification Banner -->
+          <div class="form-success-banner" id="formSuccessBanner">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <h4>Inquiry Received Successfully!</h4>
+              <p>Thank you for reaching out. A DriveX Senior Concierge will contact you within 2 business hours.</p>
+            </div>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <!-- Name Input -->
+              <div class="form-group">
+                <label for="contactName" class="form-label">Full Name <span>*</span></label>
+                <input 
+                  type="text" 
+                  id="contactName" 
+                  class="form-control" 
+                  placeholder="e.g. Alex Morgan" 
+                  required 
+                />
+                <div class="form-error" id="nameError">Please enter your full name (at least 2 characters).</div>
+              </div>
+
+              <!-- Email Input -->
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address <span>*</span></label>
+                <input 
+                  type="email" 
+                  id="contactEmail" 
+                  class="form-control" 
+                  placeholder="e.g. alex@example.com" 
+                  required 
+                />
+                <div class="form-error" id="emailError">Please enter a valid email address.</div>
+              </div>
+            </div>
+
+            <!-- Subject Select -->
+            <div class="form-group">
+              <label for="contactSubject" class="form-label">Subject / Purpose <span>*</span></label>
+              <select id="contactSubject" class="form-control" required>
+                <option value="">Select an inquiry topic...</option>
+                <option value="test-drive">Schedule a Private Test Drive</option>
+                <option value="purchase">Vehicle Purchase & Financing</option>
+                <option value="comparison">Car Comparison Consultation</option>
+                <option value="consignment">Consign / Sell My Vehicle</option>
+                <option value="custom-sourcing">Bespoke Exotic Sourcing Request</option>
+                <option value="general">General Inquiries & Showroom Visit</option>
+              </select>
+              <div class="form-error" id="subjectError">Please select an inquiry topic.</div>
+            </div>
+
+            <!-- Message Textarea -->
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message & Requirements <span>*</span></label>
+              <textarea 
+                id="contactMessage" 
+                class="form-control" 
+                placeholder="Tell us about the vehicle you are interested in, preferred test drive dates, or custom requirements..." 
+                required
+              ></textarea>
+              <div class="form-error" id="messageError">Message must be at least 10 characters long.</div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Send VIP Inquiry</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. CAR DETAILS MODAL DIALOG
+       ========================================================================= -->
+  <div class="modal-backdrop" id="carDetailsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <!-- Close Button Top Right -->
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close car details modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-body">
+        <!-- Modal Gallery Section: Main Hero Image + Prev/Next Buttons + Counter + Thumbnails -->
+        <div class="modal-gallery-wrapper">
+          <div class="modal-hero-image-wrapper">
+            <img src="" alt="Car Image" id="modalHeroImg" class="modal-hero-image" referrerpolicy="no-referrer" />
+            <div class="modal-image-gradient"></div>
+
+            <!-- Gallery Navigation Buttons -->
+            <button type="button" class="gallery-nav-btn gallery-prev-btn" id="galleryPrevBtn" aria-label="Previous vehicle image" title="Previous image">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button type="button" class="gallery-nav-btn gallery-next-btn" id="galleryNextBtn" aria-label="Next vehicle image" title="Next image">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <!-- Gallery Image Counter -->
+            <div class="gallery-counter-pill" id="galleryCounterPill">
+              <i class="fa-solid fa-images"></i>
+              <span id="galleryCounterText">1 / 4</span>
+            </div>
+
+            <!-- Favorite Button on Modal -->
+            <button type="button" class="modal-fav-btn" id="modalFavBtn" aria-label="Toggle car favorite" title="Toggle Favorite">
+              <i class="fa-regular fa-heart" id="modalFavIcon"></i>
+            </button>
+          </div>
+
+          <!-- Thumbnail Gallery Strip -->
+          <div class="modal-thumbnails-strip" id="modalThumbnailsStrip" role="tablist" aria-label="Vehicle image gallery">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <div class="modal-content-inner">
+          <!-- Header: Brand, Title, Price -->
+          <div class="modal-header-row">
+            <div>
+              <div class="modal-brand" id="modalBrand">Porsche • Track Special</div>
+              <h2 class="modal-title" id="modalTitle">911 GT3 RS</h2>
+            </div>
+            <div class="modal-price-box">
+              <div class="modal-price-lbl">Starting Showroom Price</div>
+              <div class="modal-price-val" id="modalPrice">$241,300</div>
+            </div>
+          </div>
+
+          <!-- Comprehensive Specs Grid with Mileage, Horsepower, 0-60, Top Speed, Transmission, Engine -->
+          <div class="modal-specs-grid">
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-bolt"></i>
+              <span class="v" id="modalHp">518 HP</span>
+              <span class="l">Max Power</span>
+            </div>
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-road"></i>
+              <span class="v" id="modalMileage">1,250 mi</span>
+              <span class="l">Mileage</span>
+            </div>
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-stopwatch"></i>
+              <span class="v" id="modalZeroToSixty">3.0s</span>
+              <span class="l">0-60 MPH</span>
+            </div>
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-gauge"></i>
+              <span class="v" id="modalTopSpeed">184 mph</span>
+              <span class="l">Top Speed</span>
+            </div>
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-gear"></i>
+              <span class="v" id="modalTransmission">7-Speed PDK</span>
+              <span class="l">Transmission</span>
+            </div>
+            <div class="modal-spec-card">
+              <i class="fa-solid fa-fire"></i>
+              <span class="v" id="modalEngine">4.0L Flat-6</span>
+              <span class="l">Engine Powertrain</span>
+            </div>
+          </div>
+
+          <!-- Description Section -->
+          <h4 class="modal-desc-heading">Vehicle Overview & Engineering</h4>
+          <p class="modal-desc-text" id="modalDescription">
+            Engineered with motorsport DNA, delivering unparalleled aerodynamics and race-track precision.
+          </p>
+
+          <!-- Key Features & Specs -->
+          <h4 class="modal-desc-heading">Key Aerodynamics & Package Highlights</h4>
+          <div class="modal-features-list" id="modalFeaturesList">
+            <!-- Populated dynamically by script.js -->
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modalInquireBtn">
+              <i class="fa-solid fa-calendar-check"></i>
+              <span>Book Test Drive / Inquire</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="modalCompareBtn">
+              <i class="fa-solid fa-code-compare"></i>
+              <span>Add to Compare</span>
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="closeCarModal()">
+              <i class="fa-solid fa-xmark"></i>
+              <span>Close Window</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       10. STICKY CAR COMPARISON QUICK DOCK (FLOATING BOTTOM TRAY)
+       ========================================================================= -->
+  <aside class="comparison-dock" id="comparisonDock" aria-label="Car Comparison Bar">
+    <div class="container comparison-dock-container">
+      <div class="comparison-dock-info">
+        <div class="comparison-dock-title-row">
+          <i class="fa-solid fa-code-compare text-accent"></i>
+          <span class="comparison-dock-title">Car Comparison</span>
+        </div>
+        <div class="comparison-count-text" id="comparisonCountText">
+          <strong>0/2</strong> Vehicles Selected
+        </div>
+      </div>
+
+      <!-- Slots Container -->
+      <div class="comparison-slots" id="comparisonSlots">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="comparison-dock-actions">
+        <button type="button" class="btn btn-primary" id="openComparisonModalBtn" disabled>
+          <i class="fa-solid fa-code-compare"></i>
+          <span>Compare Now</span>
+        </button>
+        <button type="button" class="btn btn-secondary btn-sm" id="clearComparisonBtn" title="Clear all comparison vehicles">
+          <i class="fa-solid fa-trash-can"></i>
+          <span>Clear</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       11. SIDE-BY-SIDE CAR COMPARISON MODAL DIALOG
+       ========================================================================= -->
+  <div class="modal-backdrop comparison-modal-backdrop" id="carComparisonModal" role="dialog" aria-modal="true" aria-labelledby="comparisonModalTitle">
+    <div class="modal-dialog comparison-modal-dialog">
+      <button class="modal-close" id="comparisonModalCloseBtn" aria-label="Close comparison modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="comparison-modal-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-code-compare"></i>
+          <span>Direct Matchup</span>
+        </div>
+        <h2 class="comparison-modal-title" id="comparisonModalTitle">Supercar Head-to-Head Comparison</h2>
+        <p class="comparison-modal-subtitle">
+          Side-by-side engineering evaluation, horsepower output, 0-60 acceleration, and telemetry comparison.
+        </p>
+      </div>
+
+      <!-- Modal Body Comparison Table / Cards -->
+      <div class="comparison-modal-body" id="comparisonModalBody">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       12. TOAST NOTIFICATION CONTAINER
+       ========================================================================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Floating Scroll-To-Top Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top of page" title="Scroll to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- =========================================================================
+       13. FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Summary -->
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span>Drive<span class="logo-x">X</span></span>
+            <span class="logo-tag">Automotive</span>
+          </a>
+          <p>
+            DriveX is a high-performance exotic automotive showcase dedicated to championing exceptional engineering, uncompromising power, and bespoke luxury.
+          </p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X Twitter" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <div class="footer-links-list">
+            <a href="#home">Home</a>
+            <a href="#stats">Statistics</a>
+            <a href="#brands">Popular Brands</a>
+            <a href="#featured">Featured Cars</a>
+            <a href="#cars">Showroom Inventory</a>
+            <a href="#about">About DriveX</a>
+            <a href="#contact">Contact & VIP Booking</a>
+          </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <div class="footer-links-list">
+            <a href="#cars" onclick="filterCarsByCategory('Supercar')">Supercars</a>
+            <a href="#cars" onclick="filterCarsByCategory('Hypercar')">Hypercars</a>
+            <a href="#cars" onclick="filterCarsByCategory('Track Special')">Track Specials</a>
+            <a href="#cars" onclick="filterCarsByCategory('Grand Tourer')">Grand Tourers</a>
+            <a href="#about">150-Point Certification</a>
+          </div>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-col">
+          <h4 class="footer-heading">DriveX Gazette</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted);">
+            Receive exclusive updates on private track days, rare hypercar allocations, and private showroom events.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" placeholder="Your VIP email address..." required aria-label="Newsletter email" />
+            <button type="submit" class="btn btn-primary btn-sm" aria-label="Subscribe to newsletter" title="Subscribe">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2024 DriveX Automotive Group. All rights reserved. (University Web Programming Showcase Project).
+        </div>
+        <div>
+          Frontend Only • HTML5 • CSS3 • Vanilla JavaScript
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript File -->
+  <script src="/script.js"></script>
+</body>
+</html>

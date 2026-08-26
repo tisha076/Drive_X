@@ -1,0 +1,6 @@
+{
+  "name": "DriveX",
+  "description": "Modern, premium frontend car showcase website built with HTML, CSS, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
